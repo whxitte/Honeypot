@@ -116,9 +116,9 @@ A simple honeypot implementation to capture and monitor malicious activity. This
 
 To monitor the honeypot activity, you can use the `monitor_honeypot.py` script:
 
-    ```bash
-    python monitor_honeypot.py
-    ```
+   ```bash
+   python monitor_honeypot.py
+   ```
 
 This script will print new log entries in a formatted table in real-time.
 
